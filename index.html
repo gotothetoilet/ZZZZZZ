@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="一個簡潔、響應式的純前端網站範例">
+  <title>ZZZZZZ 工作室</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="主要導覽">
+      <a class="brand" href="#top" aria-label="回到首頁">
+        <span class="brand-mark">Z</span>
+        <span>ZZZZZZ</span>
+      </a>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+        <span class="sr-only">開啟選單</span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#services">服務</a>
+        <a href="#work">作品</a>
+        <a href="#contact">聯絡</a>
+      </div>
+
+      <a class="nav-cta" href="#contact">開始專案</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content reveal">
+        <p class="eyebrow"><span></span> 前端設計與開發</p>
+        <h1 id="hero-title">把想法，做成<br><em>讓人想停留的網站。</em></h1>
+        <p class="hero-copy">我們打造簡潔、有節奏感的數位體驗，讓每個畫面都清楚、好用，也有記憶點。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">查看作品 <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#services">了解服務 <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+
+      <div class="hero-art reveal" aria-label="抽象展示圖">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="art-panel">
+          <div class="art-panel-top"><span>Featured / 01</span><span>2026</span></div>
+          <div class="art-type">MAKE<br><span>IT</span><br>VISIBLE.</div>
+          <div class="art-footer"><span>Digital Experience</span><span>→</span></div>
+        </div>
+        <div class="accent-block"></div>
+      </div>
+    </section>
+
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> 我們能做什麼</p>
+        <h2 id="services-title">從方向到細節，<br>一次做對。</h2>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <span class="card-number">01</span>
+          <div class="card-icon icon-layout" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h3>介面設計</h3>
+          <p>建立清楚的視覺系統與完整響應式介面。</p>
+        </article>
+        <article class="service-card reveal">
+          <span class="card-number">02</span>
+          <div class="card-icon icon-code" aria-hidden="true">&lt;/&gt;</div>
+          <h3>前端開發</h3>
+          <p>用乾淨的 HTML、CSS 與 JavaScript 實作互動。</p>
+        </article>
+        <article class="service-card reveal">
+          <span class="card-number">03</span>
+          <div class="card-icon icon-motion" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h3>動態體驗</h3>
+          <p>用克制而精準的動態提升瀏覽與操作感受。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="work-heading reveal">
+        <div>
+          <p class="eyebrow"><span></span> 精選作品</p>
+          <h2 id="work-title">近期專案</h2>
+        </div>
+        <button class="filter-button" type="button" data-filter="all">全部作品 <span>↗</span></button>
+      </div>
+
+      <div class="work-grid">
+        <article class="project-card project-large reveal" data-category="brand">
+          <div class="project-image project-image-one">
+            <div class="poster poster-one"><span>NOVA</span><small>OBJECTS / 2026</small></div>
+          </div>
+          <div class="project-meta"><h3>Nova 品牌識別</h3><span>Branding</span></div>
+        </article>
+        <article class="project-card reveal" data-category="web">
+          <div class="project-image project-image-two">
+            <div class="poster poster-two"><span>ARCHIVE</span><b>24</b></div>
+          </div>
+          <div class="project-meta"><h3>Archive 數位平台</h3><span>Web Design</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-copy reveal">
+        <p class="eyebrow"><span></span> 聯絡我們</p>
+        <h2 id="contact-title">有一個想法？<br>我們來做成。</h2>
+      </div>
+
+      <form class="contact-form reveal" novalidate>
+        <label>
+          <span>姓名</span>
+          <input type="text" name="name" autocomplete="name" placeholder="您的稱呼" required>
+        </label>
+        <label>
+          <span>電子郵件</span>
+          <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          <span>專案需求</span>
+          <textarea name="message" rows="3" placeholder="簡單描述您的需求" required></textarea>
+        </label>
+        <button class="button button-primary form-button" type="submit">送出訊息 <span aria-hidden="true">→</span></button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">Z</span><span>ZZZZZZ</span></a>
+    <p>© 2026 ZZZZZZ Studio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
